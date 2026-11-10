@@ -5,6 +5,7 @@
   * [body-miscale-card](https://github.com/dckiller51/lovelace-body-miscale-card)
   * [browser_mod](https://github.com/thomasloven/hass-browser_mod)
   * [button-card](https://github.com/custom-cards/button-card)
+  * [Calendar Card Pro](https://github.com/alexpfau/calendar-card-pro)
   * [card-mod](https://github.com/thomasloven/lovelace-card-mod)
   * [Clash Controller](https://github.com/myhades/ha-clash-controller)
   * [Colorfulclous Weather Card](https://github.com/fineemb/lovelace-colorfulclouds-weather-card)
