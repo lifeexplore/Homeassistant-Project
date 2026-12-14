@@ -26,6 +26,7 @@
   * [MQTT](https://www.home-assistant.io/integrations/mqtt)
   * [Mobile App](https://www.home-assistant.io/integrations/mobile_app)
   * [Mushroom](https://github.com/piitaya/lovelace-mushroom)
+  * [NetOrbit](https://github.com/the-scott-davis/netorbit)
   * [Node-RED Companion](https://github.com/zachowj/hass-node-red)
   * [Onvif](https://www.home-assistant.io/integrations/onvif)
   * [Passive BLE monitor integration](https://github.com/custom-components/ble_monitor)
