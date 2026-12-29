@@ -7,7 +7,6 @@
   * [button-card](https://github.com/custom-cards/button-card)
   * [Calendar Card Pro](https://github.com/alexpfau/calendar-card-pro)
   * [card-mod](https://github.com/thomasloven/lovelace-card-mod)
-  * [Clash Controller](https://github.com/myhades/ha-clash-controller)
   * [Colorfulclous Weather Card](https://github.com/fineemb/lovelace-colorfulclouds-weather-card)
   * [Config Template Card](https://github.com/iantrich/config-template-card)
   * [custom local icons](https://github.com/Mariusthvdb/custom_local_icons)
